@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "libaddressinput",
+        "License": "Apache-2.0;CC-BY-4.0",
+        "License File": "LICENSE;LICENSE",
+        "Version Number": "2610f7b1043d6784ada41392fc9392d1ea09ea07",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/external/libaddressinput.git@2610f7b1043d6784ada41392fc9392d1ea09ea07",
+        "Description": "第三方软件libaddressinput，全球地址格式验证和自动填充库"
+    }
+]
